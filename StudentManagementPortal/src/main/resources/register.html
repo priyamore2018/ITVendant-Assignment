@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1>Register a New Student</h1>
+<form method="post" action="/register">
+<label for="fanme"> Student ID:
+</label> <input name="studentId" id="student_id"  required><br><br>
+
+<label for="fanme"> First Name</label>
+<input type="text" name="firstName" id="fanme" required placeholder="Enter you First Name "><br> <br>
+
+<label for="Lname">Last Name</label>
+<input type="text" name="lastName" id="Lname" required placeholder="Enter you Last Name "><br><br>
+
+<label for="email">Email</label>
+<input type="email" name="email" id="email" required placeholder="user@example.com"><br><br>
+
+<label for="PhoneNumber">Phone Number</label>
+<input type="text" name="phoneNo" id="PhoneNumber" required maxlength="10"><br><br>
+
+<label for="gender">Select Gender</label>
+<input type="radio" name="gender" id="Female" value="Female"><label for = "Female">Female</label>
+<input type="radio" name="gender" id="Male" value="Male"><label for = "Male">Male</label> <br><br>
+
+<label for="Course">Select Course</label>
+<select name="course" id="Course">
+<option value="Software Testing">Software Testing</option>
+<option value="HTML">HTML</option>
+<option value="Java">Java</option>
+<option value="SQL">SQL</option>
+</select> <br><br>
+<button type="submit">Save</button>
+
+
+
+</form>
+    <a href="/">Back to Home</a>
+</body>
+</html>

@@ -9,7 +9,7 @@ public class DBConnection {
  public static Connection getDBConnection() throws SQLException {
 	 
 		Connection DBconnection=DriverManager.getConnection(
-				  "jdbc:postgresql://localhost:5432/school_db",
+				  "jdbc:postgresql://localhost:5432/DemoDB",
 				  "postgres",
 				  "admin123"
 				  );

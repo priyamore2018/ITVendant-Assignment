@@ -4,6 +4,8 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
+
+//Sample class created.This class file only check DB connection only.
 public class TestDBConnection {
 
 	public static void main(String[] args) {
@@ -12,7 +14,7 @@ public class TestDBConnection {
 		
 		try {
 			Connection DBConnection=DriverManager.getConnection(
-					  "jdbc:postgresql://localhost:5432/school_db",
+					  "jdbc:postgresql://localhost:5432/DemoDB",
 					  "postgres",
 					  "admin123"
 					);
