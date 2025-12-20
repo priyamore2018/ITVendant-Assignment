@@ -48,8 +48,8 @@ public class RegisterHandler implements HttpHandler {
 			String course = params.get("course");
 			String gender = params.get("gender");
 
-			// DEBUG (optional – remove later)
-			// System.out.println("Received: " + firstName + ", " + email);
+		
+			
 			System.out.println("Received: " + studentId + ", " + firstName + ", " + lastName + ", " + email + ", "
 					+ phoneNo + course + ", " + gender);
 
@@ -75,7 +75,7 @@ public class RegisterHandler implements HttpHandler {
 			exchange.sendResponseHeaders(302, -1); // 302 → HTTP Redirect
 
 		} catch (Exception e) {
-			e.printStackTrace(); // VERY IMPORTANT
+			e.printStackTrace();
 
 			// Displays error message in browser
 			String error = "Registration failed";
